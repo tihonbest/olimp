@@ -1,0 +1,34 @@
+/* SONYA — quiet Easter eggs */
+.secret-trigger{cursor:pointer;user-select:none}
+.secret-trigger:focus-visible{outline:2px solid var(--gold,#c7a66a);outline-offset:5px;border-radius:5px}
+.egg-dialog{width:min(620px,calc(100% - 28px));max-height:min(82vh,760px);overflow:auto;border:1px solid #d9c9aa;border-radius:18px;padding:0;background:#faf8f2;color:#17243a;box-shadow:0 28px 100px #09142655}
+.egg-dialog::backdrop{background:#091426b8;backdrop-filter:blur(7px)}
+.egg-top{padding:26px 30px 22px;background:linear-gradient(135deg,#132239,#263b56);color:#fff;position:relative;overflow:hidden}
+.egg-top:after{content:"S";position:absolute;right:22px;top:-43px;font:190px/1 Georgia;color:#ffffff0b;pointer-events:none}
+.egg-kicker{font:700 9px/1.4 "DM Sans",sans-serif;letter-spacing:2px;color:#d8c39d;text-transform:uppercase;position:relative;z-index:1}
+.egg-top h2{font:600 29px/1.18 "Playfair Display",Georgia,serif;margin:12px 0 0;position:relative;z-index:1}
+.egg-body{padding:26px 30px 30px}
+.egg-body p{font-size:12px;line-height:1.9;color:#697586}
+.egg-seal{width:58px;height:58px;border:1px solid #c7a66a;border-radius:50%;display:grid;place-items:center;color:#987b4d;font:24px Georgia;margin-bottom:18px;box-shadow:inset 0 0 0 4px #c7a66a22}
+.egg-actions{display:flex;justify-content:flex-end;gap:9px;margin-top:22px;flex-wrap:wrap}
+.egg-button{border:1px solid #dfd5c3;background:#f2eee5;color:#665638;border-radius:8px;padding:10px 14px;font:600 10px "DM Sans",sans-serif;cursor:pointer}
+.egg-button.primary{background:#172943;color:white;border-color:#172943}
+.egg-archive-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}
+.egg-tile{border:1px solid #e8e2d6;border-radius:11px;background:#fff;padding:16px;text-align:left;cursor:pointer;transition:transform .2s,border-color .2s}
+.egg-tile:hover{transform:translateY(-2px);border-color:#c7a66a}
+.egg-tile span{display:block;color:#a0875d;font-size:8px;letter-spacing:1.5px;font-weight:700;margin-bottom:10px}
+.egg-tile b{display:block;font:600 17px "Playfair Display",Georgia,serif;color:#17243a;margin-bottom:6px}
+.egg-tile small{display:block;color:#89919c;font-size:10px;line-height:1.6}
+.egg-paper{border:1px solid #d9d0bf;background:#f6f2e8;padding:22px;box-shadow:0 8px 24px #1a2b3d0c}
+.egg-paper .paper-masthead{text-align:center;font:700 9px "DM Sans";letter-spacing:3px;color:#90764c;border-bottom:2px solid #25364c;padding-bottom:12px}
+.egg-paper h3{font:700 clamp(25px,5vw,38px)/1.08 "Playfair Display",Georgia,serif;color:#17243a;margin:17px 0 10px}
+.egg-paper .paper-deck{font:italic 13px/1.6 "Playfair Display",Georgia,serif;color:#796a53}
+.egg-paper .paper-rule{height:1px;background:#d8cdb9;margin:16px 0}
+.egg-paper p{font:11px/1.8 "DM Sans",sans-serif;color:#697586}
+.egg-toast{position:fixed;z-index:1000;left:50%;bottom:24px;transform:translate(-50%,14px);opacity:0;pointer-events:none;background:#172943;color:#fff;border:1px solid #b89a66;border-radius:9px;padding:11px 16px;font:11px "DM Sans",sans-serif;box-shadow:0 12px 35px #09142630;transition:opacity .22s,transform .22s;max-width:calc(100% - 32px);text-align:center}
+.egg-toast.show{opacity:1;transform:translate(-50%,0)}
+body.diplomatic-mode{--paper:#eee9dc;--ink:#14243a;filter:sepia(.08)}
+body.diplomatic-mode .hero-panel,body.diplomatic-mode .ed-hero{background:linear-gradient(110deg,#263b52,#46566a)!important}
+body.diplomatic-mode:after{content:"DIPLOMATIC MODE";position:fixed;right:12px;bottom:8px;z-index:40;font:700 7px "DM Sans";letter-spacing:2px;color:#9a8054;pointer-events:none}
+@media(max-width:560px){.egg-body{padding:22px}.egg-top{padding:23px}.egg-archive-grid{grid-template-columns:1fr}.egg-top h2{font-size:25px}}
+@media(prefers-reduced-motion:reduce){.egg-tile,.egg-toast{transition:none}}
